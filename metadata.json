@@ -1,0 +1,8 @@
+{
+  "name": "Arène Royale",
+  "description": "Jeu de bataille royale 3D tactique avec cartes variées, construction, modes solo/équipe et multijoueur local (créer ou rejoindre une partie).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
